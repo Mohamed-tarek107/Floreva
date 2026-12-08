@@ -8,13 +8,13 @@
 </head>
 <body>
     <div class="page">
-    <div class="motto">Where Flowers Tell Stories</div>
+    <div id= "mottto"class="motto">Where Flowers Tell Stories</div>
 
     <header class="header">
         <a href="#home"><img src="./flowers/flor_va_logo_transparent_png.png" class="logo" alt="Floreva" /></a>
         <nav>
             <ul class="menu">
-                <li><a href="#home">Home</a></li>
+                <li><a href="#mottto">Home</a></li>
                 <li><a href="#menu">Products</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#contact">Contact</a></li>
@@ -45,7 +45,7 @@
         </div>
         </section>
 
-  <!--zidan part-->  
+    <!--zidan part-->  
 <section id = "menu" class = "zidan-menu-container">
         <h1 class= "zidan-section-title">Our Flowers</h1>
         <h4>Click "Add to cart" on any bouquet to move it to the first spot.</h4>
@@ -55,14 +55,14 @@
                 <h3>Pink garden roses (New item)</h3><br>
                 <p>Soft pink roses wrapped in brown kraft paper with fresh eucalyptius leaves.</p> <br><br>
                 <span >2000 EGP<br></span><br>
-                 <button class="zidan-add-to-cart-btn">Add to Cart</button>
+                    <button class="zidan-add-to-cart-btn">Add to Cart</button>
             </div>
             <div class="zidan-menu-item">
                 <img src = "flowers/2.jpg">
                 <h3>White Lily Bouquet </h3><br>
                 <p>Clean white  lilies and baby breath,great for birthdays or thank-you gifts.</p> <br><br>
                 <span>2600 EGP</span><BR><br>
-                     <button class="zidan-add-to-cart-btn">Add to Cart</button>
+                        <button class="zidan-add-to-cart-btn">Add to Cart</button>
                 
             </div>
             <div class="zidan-menu-item">
@@ -95,6 +95,80 @@
                 <button class="zidan-add-to-cart-btn">Add to Cart</button>
             </div>
         </section>
+
+
+
+        <!-- MAI PART -->
+            <section id="about" class="about">
+    <div class="about-container">
+
+        <img src="./flowers/About.jpeg" alt="Floerva Flower Shop">
+
+        <div class="about-text">
+            <h2>About Us</h2>
+
+            <p>
+                Floérva started in 2021 as a small neighborhood
+                flower shop with a simple goal: make it easy to buy
+                fresh, honest flowers without heavy plastic wrapping.
+            </p>
+
+            <p>
+                Every morning, we pick seasonal stems from local
+                growers and tie each bouquet by hand. Whether you
+                need one small bunch for your desk or a gift for
+                someone special, we keep our arrangements natural
+                and long-lasting.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <div class="contact-container">
+
+        <div class="contact-info">
+            <h2>Contact Us</h2>
+
+            <p>
+                Have a question about an order or want a custom
+                bouquet? Send us a quick message.
+            </p>
+
+            <p><strong>Address:</strong> 44 Abu el Feda, Cairo, Egypt</p>
+            <p><strong>Hours:</strong> Sun – Thu, 6:00 AM – 10:00 PM</p>
+            <p><strong>Phone:</strong> +201110988462</p>
+            <p><strong>Email:</strong> floreva@gmail.com</p>
+        </div>
+
+        <form class="contact-form">
+
+            <label for="name">Your Name</label>
+            <input type="text" id="name"
+                    placeholder="Mai Hisham" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email"
+                    placeholder="mai@example.com" required>
+
+            <label for="message">Message</label>
+            <textarea id="message"
+                        placeholder="Tell us what flowers you are looking for..."
+                        required>
+            </textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+    </div>
+</section>
+
+<footer class="footer">
+    <p>Floérva © 2026</p>
+    <p>Hand-tied blooms, picked fresh every morning.</p>
+</footer>
 
     </main>
     </div>
