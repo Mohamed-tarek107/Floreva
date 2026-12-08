@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Commissioner', sans-serif;
+    background: #6B1D2F;
+    padding: 15px;
+}
+
+.page {
+    max-width: 1000px;
+    margin: auto;
+    background: #F8E5E8;
+}
+
+.motto,
+footer {
+    background: #6B1D2F;
+    color: #FAF7F2;
+    padding: 8px;
+    text-align: center;
+    font-size: 11px;
+}
+
+.motto {
+    font-family: 'Crimson Pro', Georgia, serif;
+    font-style: italic;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 22px;
+}
+
+header h2,
+h1,
+form h2 {
+    color: #6B1D2F;
+    font-family: 'Crimson Pro', serif;
+}
+
+header h2 {
+    font-size: 20px;
+}
+
+nav {
+    display: flex;
+    gap: 15px;
+}
+
+nav a {
+    transition: transform 180ms cubic-bezier(.34, 1.56, .64, 1);
+}
+
+nav a:hover {
+    transform: translateY(-3px);
+}
+
+a {
+    text-decoration: none;
+    color: #6B1D2F;
+    font-size: 12px;
+}
+
+.login {
+    background: #6B1D2F;
+    color: white;
+    padding: 7px 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 12px;
+    transition: transform 180ms cubic-bezier(.34, 1.56, .64, 1);
+}
+
+.login:hover {
+    transform: translateY(-3px);
+}
+
+main {
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 25px;
+}
+
+main>p {
+    margin: 4px 0 15px;
+    color: #634B50;
+    font-size: 12px;
+}
+
+.forms {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+form {
+    background: white;
+    padding: 15px;
+    width: 280px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    text-align: left;
+    border: 1px solid #E6CFD3;
+    border-radius: 6px;
+}
+
+form h2 {
+    font-size: 19px;
+    margin-bottom: 3px;
+}
+
+form label {
+    font-size: 11px;
+}
+
+input {
+    padding: 7px;
+    font-size: 11px;
+    border: 1px solid #E6CFD3;
+    border-radius: 5px;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 22px;
+}
